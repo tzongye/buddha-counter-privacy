@@ -45,64 +45,53 @@
 <div class="lang-switch"><a href="#zh">繁體中文</a> · <a href="#en">English</a></div>
 
 <h1 id="zh">念佛計數器 — 隱私權政策</h1>
-<p class="meta">最後更新：2026 年 12 月 9 日</p>
+<p class="meta">適用範圍：念佛計數器網頁版（PWA）　·　最後更新：2026 年 12 月 9 日</p>
 
 <section>
 <h2>簡要說明</h2>
 <p><strong>念佛計數器不會蒐集、儲存或分享您的任何個人資料。</strong></p>
-<p>您的所有修行記錄——包含咒語名稱、計數次數、目標設定與每日統計——都只儲存在您的裝置本機，不會上傳到任何伺服器。本 App 沒有帳號系統，也不需要註冊或登入。</p>
+<p>您的所有修行記錄——包含咒語名稱、計數次數、目標設定與每日統計——都只儲存在您瀏覽器的本機儲存空間，不會上傳到任何伺服器。本服務沒有帳號系統，也不需要註冊或登入。</p>
 </section>
 
 <section>
-<h2>本 App 儲存哪些資料</h2>
-<p>以下資料儲存於您裝置的應用程式私有空間，僅供本 App 使用：</p>
+<h2>儲存哪些資料</h2>
+<p>以下資料儲存於您裝置上瀏覽器的本機儲存空間（localStorage），僅供本服務使用：</p>
 <table>
   <tr><th>資料</th><th>用途</th></tr>
   <tr><td>咒語名稱與計數次數</td><td>顯示與累計您的修行記錄</td></tr>
   <tr><td>目標次數設定</td><td>達成目標時提示您</td></tr>
   <tr><td>每日計數紀錄</td><td>產生今日／本週／本月／總計統計</td></tr>
-  <tr><td>震動與提醒偏好設定</td><td>記住您的使用習慣</td></tr>
-  <tr><td>專業版購買狀態</td><td>離線時仍能保有已購買的權益</td></tr>
+  <tr><td>偏好設定</td><td>記住您的使用習慣</td></tr>
+  <tr><td>專業版授權碼與驗證狀態</td><td>離線時仍能保有已購買的權益</td></tr>
 </table>
-<p>解除安裝本 App 時，上述資料會一併從裝置移除。本 App 不提供雲端備份，因此請注意解除安裝後記錄無法復原。</p>
+<p>清除瀏覽器網站資料或移除已安裝的網頁應用程式時，上述資料可能一併被刪除。本服務不提供雲端備份，因此刪除後記錄無法復原。</p>
 </section>
 
 <section>
 <h2>網路連線與第三方服務</h2>
-<p>本 App 的程式碼不會主動連線到任何伺服器，也沒有內建廣告、行為分析或追蹤工具。</p>
-<p>唯一的例外是<strong>購買專業版</strong>時，會透過 <strong>Google Play 帳務服務</strong>完成交易。此流程由 Google 處理，本 App 不會接觸也不會儲存您的信用卡號、帳單地址或任何付款資訊。因為使用了此服務，應用程式安裝時會包含網路存取權限。</p>
-<p>關於 Google 如何處理付款相關資料，請參閱
-  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</p>
+<p>本服務沒有廣告、行為分析或追蹤工具，也不使用 Cookie 來追蹤您。為了離線可用，網頁檔案會由 Service Worker 快取在您的裝置上。</p>
+<p>唯一的例外是<strong>購買與啟用專業版</strong>，此流程由 <strong>Polar</strong>（polar.sh）處理：</p>
+<ul>
+  <li>購買時，您會前往 Polar 的結帳頁面，付款資訊（如信用卡）由 Polar 及其金流夥伴處理，本服務不會接觸也不會儲存。Polar 會將授權碼寄到您填寫的電子郵件。</li>
+  <li>啟用專業版時，本服務會將您輸入的<strong>授權碼</strong>傳送至 Polar 驗證，之後約每 7 天在連線時複查一次。除授權碼外，不會傳送其他資料。</li>
+</ul>
+<p>關於 Polar 如何處理資料，請參閱
+  <a href="https://polar.sh/legal/privacy" target="_blank" rel="noopener">Polar 隱私權政策</a>。</p>
 </section>
 
 <section>
-<h2>權限說明</h2>
-<table>
-  <tr><th>權限</th><th>用途</th></tr>
-  <tr><td>震動</td><td>計數時提供觸覺回饋，可在設定中關閉</td></tr>
-  <tr><td>通知</td><td>發送您自行設定的每日修行提醒，可在設定中關閉</td></tr>
-  <tr><td>開機完成</td><td>裝置重新開機後重新排定您的每日提醒</td></tr>
-  <tr><td>網路存取</td><td>由 Google Play 帳務服務使用，僅用於處理購買</td></tr>
-</table>
-<p>本 App 不會存取您的通訊錄、相機、麥克風、位置資訊或相簿。</p>
-</section>
-
-<section>
-<h2>網頁版（PWA）</h2>
-<p>網頁版與 App 一樣，修行記錄只儲存在您瀏覽器的本機儲存空間，不會上傳到任何伺服器，也不需要帳號。清除瀏覽器資料或更換裝置，記錄會一併消失，請善用「設定」中的匯出備份。為了離線可用，瀏覽器也會快取網頁本身的程式檔案。</p>
-<p><strong>網站託管：</strong>網頁由 <strong>Cloudflare</strong> 託管。依一般網路服務慣例，託管服務可能記錄連線日誌（例如 IP 位址）。網頁本身沒有廣告、行為分析或追蹤工具。</p>
-<p><strong>購買專業版：</strong>付款由 <strong>Polar</strong> 處理，Polar 是此交易的銷售商（merchant of record）。購買時 Polar 會向您收集電子郵件、付款資訊與帳單國家，並以該電子郵件讓您登入買家入口取得授權碼。本服務不會取得您的付款資訊，Polar 如何處理這些資料，請參閱 <a href="https://polar.sh/legal/privacy-policy" target="_blank" rel="noopener">Polar 隱私權政策</a>。</p>
-<p><strong>啟用授權碼：</strong>您在網頁輸入授權碼後，網頁會將<strong>授權碼與本服務的組織代號</strong>傳送至 Polar 驗證，之後約每 7 天在背景複查一次。除此之外，網頁不會連線到其他伺服器。驗證通過後，授權碼會儲存在您瀏覽器的本機，使離線時仍保有專業版。</p>
+<h2>裝置功能</h2>
+<p>為方便您持續計數，本服務可能請求瀏覽器的「螢幕恆亮」功能，避免螢幕在計數時自動關閉。本服務不會存取您的通訊錄、相機、麥克風、位置資訊或相簿。</p>
 </section>
 
 <section>
 <h2>兒童隱私</h2>
-<p>本 App 不會針對任何年齡層的使用者蒐集個人資料，亦不含針對兒童的行銷內容。</p>
+<p>本服務不會針對任何年齡層的使用者蒐集個人資料，亦不含針對兒童的行銷內容。</p>
 </section>
 
 <section>
 <h2>政策變更</h2>
-<p>若本 App 未來新增會影響資料處理方式的功能（例如雲端同步），本頁面將會更新，並標註新的更新日期。</p>
+<p>若本服務未來新增會影響資料處理方式的功能（例如雲端同步），本頁面將會更新，並標註新的更新日期。</p>
 </section>
 
 <section>
@@ -114,64 +103,53 @@
 <hr>
 
 <h1 id="en">Buddha Counter — Privacy Policy</h1>
-<p class="meta">Last updated: 9 December 2026</p>
+<p class="meta">Applies to: the Buddha Counter web app (PWA)  ·  Last updated: 9 December 2026</p>
 
 <section>
 <h2>Summary</h2>
 <p><strong>Buddha Counter does not collect, store, or share any of your personal data.</strong></p>
-<p>All of your practice records — mantra names, counts, goals, and daily statistics — are stored only on your own device and are never uploaded to any server. The app has no accounts and requires no registration or sign-in.</p>
+<p>All of your practice records — mantra names, counts, goals, and daily statistics — are stored only in your browser's local storage and are never uploaded to any server. The service has no accounts and requires no registration or sign-in.</p>
 </section>
 
 <section>
-<h2>What the app stores</h2>
-<p>The following is stored in the app's private storage on your device and is used only by the app:</p>
+<h2>What is stored</h2>
+<p>The following is stored in your browser's local storage (localStorage) on your device and is used only by the service:</p>
 <table>
   <tr><th>Data</th><th>Purpose</th></tr>
   <tr><td>Mantra names and counts</td><td>Display and accumulate your practice records</td></tr>
   <tr><td>Goal settings</td><td>Notify you when a goal is reached</td></tr>
   <tr><td>Daily count records</td><td>Produce today / week / month / all-time statistics</td></tr>
-  <tr><td>Haptic and reminder preferences</td><td>Remember your settings</td></tr>
-  <tr><td>Pro purchase status</td><td>Keep your purchased features available offline</td></tr>
+  <tr><td>Preferences</td><td>Remember your settings</td></tr>
+  <tr><td>Pro license key and verification status</td><td>Keep your purchased features available offline</td></tr>
 </table>
-<p>Uninstalling the app removes this data from your device. The app offers no cloud backup, so records cannot be recovered after uninstalling.</p>
+<p>Clearing your browser's site data or removing the installed web app may delete this data. There is no cloud backup, so records cannot be recovered once deleted.</p>
 </section>
 
 <section>
 <h2>Network access and third-party services</h2>
-<p>The app's own code makes no network requests. It contains no advertising, analytics, or tracking software.</p>
-<p>The only exception is <strong>purchasing the Pro version</strong>, which is handled by <strong>Google Play Billing</strong>. Google processes that transaction; the app never sees or stores your card number, billing address, or any payment details. Because this service is included, the installed app carries network access permissions.</p>
-<p>For how Google handles payment data, see the
-  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+<p>The service contains no advertising, analytics, or tracking software, and does not use cookies to track you. To work offline, the app's files are cached on your device by a service worker.</p>
+<p>The only exception is <strong>purchasing and activating Pro</strong>, which is handled by <strong>Polar</strong> (polar.sh):</p>
+<ul>
+  <li>When you buy, you are taken to Polar's checkout page. Payment details (such as your card) are handled by Polar and its payment partners; this service never sees or stores them. Polar emails the license key to the address you provide.</li>
+  <li>When you activate Pro, the <strong>license key</strong> you enter is sent to Polar for verification, and re-checked about every 7 days while you are online. Nothing other than the license key is sent.</li>
+</ul>
+<p>For how Polar handles data, see the
+  <a href="https://polar.sh/legal/privacy" target="_blank" rel="noopener">Polar Privacy Policy</a>.</p>
 </section>
 
 <section>
-<h2>Permissions</h2>
-<table>
-  <tr><th>Permission</th><th>Purpose</th></tr>
-  <tr><td>Vibrate</td><td>Haptic feedback while counting; can be turned off in Settings</td></tr>
-  <tr><td>Notifications</td><td>Daily practice reminders you set yourself; can be turned off in Settings</td></tr>
-  <tr><td>Boot completed</td><td>Re-schedule your daily reminder after the device restarts</td></tr>
-  <tr><td>Network access</td><td>Used by Google Play Billing, for purchases only</td></tr>
-</table>
-<p>The app does not access your contacts, camera, microphone, location, or photos.</p>
-</section>
-
-<section>
-<h2>Web version (PWA)</h2>
-<p>Like the app, the web version keeps your practice records only in your browser's local storage. They are never uploaded, and no account is needed. Clearing browser data or switching devices removes them, so please use the export backup in Settings. To work offline, your browser also caches the web app's own files.</p>
-<p><strong>Hosting:</strong> The web version is hosted by <strong>Cloudflare</strong>. As is usual for web services, the hosting provider may keep connection logs (such as IP addresses). The page itself contains no advertising, analytics, or tracking tools.</p>
-<p><strong>Buying Pro:</strong> Payment is handled by <strong>Polar</strong>, the merchant of record for the sale. When you buy, Polar collects your email address, payment details, and billing country, and uses that email to let you sign in to its customer portal to get your license key. We do not receive your payment details. For how Polar handles this data, see the <a href="https://polar.sh/legal/privacy-policy" target="_blank" rel="noopener">Polar Privacy Policy</a>.</p>
-<p><strong>Activating a license key:</strong> When you enter a license key, the page sends the <strong>key and our organization ID</strong> to Polar to verify it, and re-checks it in the background about every 7 days. Apart from that, the page contacts no other servers. Once verified, the key is stored locally in your browser so Pro keeps working offline.</p>
+<h2>Device features</h2>
+<p>To help you keep counting, the service may request your browser's screen wake lock so the display does not turn off. It does not access your contacts, camera, microphone, location, or photos.</p>
 </section>
 
 <section>
 <h2>Children's privacy</h2>
-<p>The app collects no personal data from users of any age and contains no marketing directed at children.</p>
+<p>The service collects no personal data from users of any age and contains no marketing directed at children.</p>
 </section>
 
 <section>
 <h2>Changes to this policy</h2>
-<p>If the app later gains features that change how data is handled (for example cloud sync), this page will be updated with a new revision date.</p>
+<p>If the service later gains features that change how data is handled (for example cloud sync), this page will be updated with a new revision date.</p>
 </section>
 
 <section>
